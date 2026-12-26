@@ -18,7 +18,3 @@ I evaluated 25 baseline models across 1,071 behavioral datasets. A model that re
 
 [Benchmark results](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
 
-## Education
-
-**University of Warwick** · Master of Public Health  
-**Capital Medical University** · Bachelor’s degree in Preventive Medicine
