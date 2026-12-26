@@ -6,15 +6,11 @@
 
 *Manuscript under review · Tsinghua University*
 
-I helped design a survey that links a person’s health question, the AI reply and the person’s assessment of that reply. The examples show how a scoring rule can change the apparent link between education and reply quality.
-
 [Survey example code](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/demo/session.js) · [Synthetic experiments](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/docs/methods.md)
 
 ### [Predicting human decisions across tasks and people](https://github.com/zhangychi/human-decision-prediction)
 
 *Ongoing collaboration · Preliminary results*
-
-I evaluated 25 baseline models across 1,071 behavioral datasets. A model that reduced error overall performed worse than a constant predictor when people had to divide a fixed budget.
 
 [Benchmark results](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
 
