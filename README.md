@@ -1,22 +1,26 @@
 # Yichi Zhang
 
-I study how people make decisions and how AI systems interpret the information people give them. My interest in these questions grew out of public health research.
+I study how the information people share shapes what AI systems can infer about them. In health research, I ask whose needs come through clearly in a conversation with AI. In behavioral modeling, I ask how much we can learn about one choice from a person’s other decisions.
 
-## Current project
+## Current research
 
-### Predicting human decisions with AI
+### [Educational inequality in AI-mediated healthcare](https://github.com/zhangychi/ai-healthcare-inequality)
 
-When can an AI model predict what a person will choose, and when does it get that choice wrong? I’m interested in what those errors can tell us about how people make decisions.
+*Manuscript under review · Tsinghua University*
 
-## Research experience
+I helped design a survey that links a person’s health question, the AI reply and the person’s assessment of that reply. The examples show how a scoring rule can change the apparent link between education and reply quality.
 
-### How people describe health concerns to AI
+[Survey example code](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/demo/session.js) · [Synthetic experiments](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/docs/methods.md)
 
-I helped design and run a study of how people ask an AI assistant for health information. I worked on the JavaScript code that connected the survey to a language model through an API.
+### [Predicting human decisions across tasks and people](https://github.com/zhangychi/human-decision-prediction)
 
-We examined whether differences in education were reflected in the information people provided, the quality of the replies they received, and how they rated the interaction.
+*Ongoing collaboration · Preliminary results*
+
+I evaluated 25 baseline models across 1,071 behavioral datasets. A model that reduced error overall performed worse than a constant predictor when people had to divide a fixed budget.
+
+[Benchmark results](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
 
 ## Education
 
-- **University of Warwick** — Master of Public Health
-- **Capital Medical University** — Bachelor's degree in Preventive Medicine
+**University of Warwick** · Master of Public Health  
+**Capital Medical University** · Bachelor’s degree in Preventive Medicine
