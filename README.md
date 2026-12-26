@@ -1,7 +1,5 @@
 # Yichi Zhang
 
-I study how the information people share shapes what AI systems can infer about them. In health research, I ask whose needs come through clearly in a conversation with AI. In behavioral modeling, I ask how much we can learn about one choice from a person’s other decisions.
-
 ## Current research
 
 ### [Educational inequality in AI-mediated healthcare](https://github.com/zhangychi/ai-healthcare-inequality)
