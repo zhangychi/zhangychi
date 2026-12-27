@@ -14,3 +14,10 @@
 
 [Benchmark results](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
 
+## Undergraduate thesis
+
+### [Evaluating EV71 vaccination in Beijing](https://github.com/zhangychi/ev71-vaccination-beijing)
+
+*Capital Medical University · Public Health · 2022*
+
+[Model results](https://github.com/zhangychi/ev71-vaccination-beijing/blob/main/results/comparisons.csv) · [Methods and data sources](https://github.com/zhangychi/ev71-vaccination-beijing/blob/main/docs/methods.md) · [R analysis](https://github.com/zhangychi/ev71-vaccination-beijing/blob/main/run.R)
