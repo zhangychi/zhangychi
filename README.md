@@ -2,6 +2,12 @@
 
 ## Current research
 
+### [Allocating tests for ICU risk prediction under a fixed budget](https://github.com/zhangychi/fixed-budget-ranking)
+
+We compared **three allocation strategies** with uniform testing across **200 synthetic cohorts of 2,000 cases each**. Reassigning 20% of tests to the most uncertain cases improved mean AUROC.
+
+[Simulation results](https://github.com/zhangychi/fixed-budget-ranking#what-changed) · [Allocation example](https://github.com/zhangychi/fixed-budget-ranking/blob/main/example.md) · [Python code](https://github.com/zhangychi/fixed-budget-ranking/blob/main/simulate.py)
+
 ### [Educational inequality in AI-mediated healthcare](https://github.com/zhangychi/ai-healthcare-inequality)
 
 *Manuscript under review*
