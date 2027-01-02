@@ -4,15 +4,15 @@
 
 ### [Educational inequality in AI-mediated healthcare](https://github.com/zhangychi/ai-healthcare-inequality)
 
-*Manuscript under review
+*Manuscript under review*
 
 [Survey example code](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/demo/session.js) · [Synthetic experiments](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/docs/methods.md)
 
-### [Predicting human decisions across tasks and people](https://github.com/zhangychi/human-decision-prediction)
+### [Predicting human decisions with LLM-designed models](https://github.com/zhangychi/human-decision-prediction)
 
-*Ongoing collaboration · Preliminary results*
+Our benchmark spans **1,072 behavioral datasets** and 25 baseline models. We highlight LLM results for **100 datasets selected from this benchmark**.
 
-[Benchmark results](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
+[100-dataset results](https://github.com/zhangychi/human-decision-prediction#results-for-the-100-dataset-subset) · [25-model benchmark](https://github.com/zhangychi/human-decision-prediction/blob/main/benchmark/README.md) · [Independent experiment with public data](https://github.com/zhangychi/human-decision-prediction/blob/main/docs/methods.md)
 
 ## Thesis
 
