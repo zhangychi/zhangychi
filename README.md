@@ -12,6 +12,8 @@ We compared **three allocation strategies** with uniform testing across **200 sy
 
 *Manuscript under review*
 
+We study whether the clarity of symptom descriptions and the quality of AI replies vary with **educational background**. I wrote the **JavaScript** that connects the survey to a language model and links each exchange to the participant’s rating.
+
 [Survey example code](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/demo/session.js) · [Synthetic experiments](https://github.com/zhangychi/ai-healthcare-inequality/blob/main/docs/methods.md)
 
 ### [Predicting human decisions with LLM-designed models](https://github.com/zhangychi/human-decision-prediction)
